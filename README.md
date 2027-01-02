@@ -10,6 +10,10 @@
 - Chorus – game development, backend and server management
 - Plexdev.xyz - plexdevelopment product installer & management suite
 
+## Cyber Security related work
+- CVE-2027-26841
+
+
 ## Technologies
 - JavaScript (Node.js)
 - Python
